@@ -6,7 +6,7 @@ This is **learn-github-copilot** – a reference project for exploring and demon
 
 ## Repository Layout
 
-```
+```text
 learn-github-copilot/
 ├── .github/
 │   ├── copilot-instructions.md        # This file – repo-wide Copilot instructions
@@ -36,6 +36,7 @@ learn-github-copilot/
 ## Build and Test Commands
 
 ### Python
+
 ```bash
 # Run all Python tests
 python -m pytest examples/python/tests/ -v
@@ -45,6 +46,7 @@ python examples/python/basics.py
 ```
 
 ### JavaScript
+
 ```bash
 # Run all JavaScript tests (no extra dependencies required)
 node examples/javascript/tests/test_basics.js

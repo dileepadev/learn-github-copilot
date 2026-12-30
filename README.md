@@ -16,7 +16,7 @@ This project is designed to explore and demonstrate the capabilities of GitHub C
 
 ## Repository Structure
 
-```
+```text
 learn-github-copilot/
 ├── .github/
 │   ├── copilot-instructions.md        # Repo-wide Copilot custom instructions
@@ -52,7 +52,7 @@ learn-github-copilot/
 The `examples/` directory contains hands-on demonstrations of GitHub Copilot capabilities:
 
 | Example | Description |
-|---------|-------------|
+| --------- | ------------- |
 | [`examples/python/basics.py`](examples/python/basics.py) | Python functions generated with Copilot assistance |
 | [`examples/python/tests/test_basics.py`](examples/python/tests/test_basics.py) | pytest tests for the Python examples |
 | [`examples/javascript/basics.js`](examples/javascript/basics.js) | JavaScript utilities generated with Copilot assistance |
@@ -63,7 +63,7 @@ The `examples/` directory contains hands-on demonstrations of GitHub Copilot cap
 This repository includes dedicated GitHub Copilot configuration files to enhance Copilot's suggestions and enable reusable workflows:
 
 | File | Purpose |
-|------|---------|
+| ------ | --------- |
 | [`.github/copilot-instructions.md`](.github/copilot-instructions.md) | Repository-wide custom instructions applied to every Copilot interaction |
 | [`.github/instructions/python.instructions.md`](.github/instructions/python.instructions.md) | Path-specific instructions applied when working on Python files |
 | [`.github/instructions/javascript.instructions.md`](.github/instructions/javascript.instructions.md) | Path-specific instructions applied when working on JavaScript files |

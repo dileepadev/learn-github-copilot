@@ -3,6 +3,8 @@ description: "Generate comprehensive unit tests for a function or module in this
 argument-hint: "Paste the function(s) you want tests for, or reference a file path"
 ---
 
+# Generate tests
+
 Generate comprehensive unit tests for the code provided below (or at the referenced path).
 
 ## Requirements

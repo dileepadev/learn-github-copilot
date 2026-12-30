@@ -9,6 +9,7 @@ code Copilot helped produce.
 
 # --- Example 1: Calculate the factorial of a number ---
 
+
 def factorial(n):
     """Return the factorial of a non-negative integer n."""
     if n < 0:
@@ -20,6 +21,7 @@ def factorial(n):
 
 # --- Example 2: Check if a string is a palindrome ---
 
+
 def is_palindrome(s):
     """Return True if the string s is a palindrome, ignoring case and spaces."""
     cleaned = s.replace(" ", "").lower()
@@ -27,6 +29,7 @@ def is_palindrome(s):
 
 
 # --- Example 3: Find the most frequent element in a list ---
+
 
 def most_frequent(items):
     """Return the element that appears most frequently in the list."""
@@ -37,12 +40,14 @@ def most_frequent(items):
 
 # --- Example 4: Convert Celsius to Fahrenheit ---
 
+
 def celsius_to_fahrenheit(celsius):
     """Convert a temperature from Celsius to Fahrenheit."""
     return celsius * 9 / 5 + 32
 
 
 # --- Example 5: Flatten a nested list ---
+
 
 def flatten(nested):
     """Recursively flatten a nested list into a single list."""
@@ -56,8 +61,8 @@ def flatten(nested):
 
 
 if __name__ == "__main__":
-    print(factorial(5))                        # 120
-    print(is_palindrome("racecar"))            # True
+    print(factorial(5))  # 120
+    print(is_palindrome("racecar"))  # True
     print(most_frequent([1, 2, 2, 3, 3, 3]))  # 3
-    print(celsius_to_fahrenheit(100))          # 212.0
-    print(flatten([1, [2, [3, 4]], 5]))        # [1, 2, 3, 4, 5]
+    print(celsius_to_fahrenheit(100))  # 212.0
+    print(flatten([1, [2, [3, 4]], 5]))  # [1, 2, 3, 4, 5]

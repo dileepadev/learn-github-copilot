@@ -3,6 +3,8 @@ description: "Scaffold a new utility example following the conventions of this r
 argument-hint: "Describe the utility function(s) you want to add and the language (python or javascript)"
 ---
 
+# Add an example
+
 Add a new utility function to this repository following the existing conventions.
 
 ## Steps
