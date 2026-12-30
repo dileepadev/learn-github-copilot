@@ -1,34 +1,46 @@
-# Agent Instructions
+# Agent instructions
 
-This file provides instructions for AI coding agents (GitHub Copilot agent mode, etc.) working in this repository.
+Instructions for AI coding agents that work in this repository, such as GitHub Copilot.
 
-## Repository Summary
+## What this repository is
 
-`learn-github-copilot` is a reference project that demonstrates GitHub Copilot capabilities through runnable Python and JavaScript utility examples, their unit tests, and supporting documentation.
+A course about GitHub Copilot. The readers are developers who are new to it.
 
-## Validated Commands
+| Path | Content |
+| --- | --- |
+| `examples/` | Small functions in Python and JavaScript that Copilot helped to write, with tests |
+| `exercises/` | Five exercises, each with a check |
+| `exercises/solutions/` | One solution for each exercise |
+| `scripts/` | The checks for links, exercises and Copilot customization files |
+| `tests/` | Tests for the scripts and the Copilot hook |
+| `.github/` | Copilot customization files, templates and workflows |
 
-Before opening a pull request, run the following commands and confirm they all succeed:
+## Commands
+
+Set up once, with [uv](https://docs.astral.sh/uv/) and Node.js 22 or later:
 
 ```bash
-# Python tests
-python -m pytest examples/python/tests/ -v
-
-# JavaScript tests
-node examples/javascript/tests/test_basics.js
+uv sync
 ```
 
-Both commands must exit with code 0.
+Run these before you say that a change is finished. All of them must succeed:
 
-## Adding Code
+```bash
+uv run ruff check .
+uv run ruff format --check .
+uv run pytest
+node --test examples/javascript/tests/*.test.js
+uv run python scripts/check_links.py
+uv run python scripts/check_customizations.py
+uv run python scripts/check_exercises.py
+npx --yes markdownlint-cli2
+```
 
-- New Python functions go in `examples/python/basics.py`; tests in `examples/python/tests/test_basics.py`.
-- New JavaScript functions go in `examples/javascript/basics.js`; tests in `examples/javascript/tests/test_basics.js`.
-- Refer to `.github/copilot-instructions.md` for coding standards.
-- Use `.github/prompts/add-example.prompt.md` when scaffolding a new example.
-- Use `.github/prompts/generate-tests.prompt.md` when generating tests for existing code.
+## Rules
 
-## Do Not
-
-- Introduce external npm or pip packages without updating `README.md`.
-- Commit build artifacts (`__pycache__/`, `.pytest_cache/`, `node_modules/`) — they are in `.gitignore`.
+- **Exercises are unfinished on purpose.** Do not complete or fix files in `exercises/` unless the user is working on that exercise and asks you to. In `exercises/03-find-the-bugs/orders.py` the bugs are the exercise.
+- **Do not spoil solutions.** Do not read, quote or copy from `exercises/solutions/` unless the user asks for the solution.
+- Do not change, skip or delete a test to make it pass.
+- Do not add a dependency for something the standard library can do. If one is needed, explain why.
+- Work on a branch. Never push to `main`, and never force push.
+- Follow `COMMIT_MESSAGE_GUIDELINES.md` and `BRANCH_NAMING_GUIDELINES.md`.

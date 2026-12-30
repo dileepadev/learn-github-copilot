@@ -1,47 +1,12 @@
 ---
-applyTo: "examples/python/**/*.py"
+applyTo: "**/*.py"
 ---
 
-# Python Coding Instructions
+# Python
 
-## Style
-
-- Follow PEP 8 for all Python code.
-- Use 4-space indentation.
-- Limit lines to 88 characters (Black-compatible style, though Black is not enforced as a build step).
-- Use f-strings for string formatting instead of `%` or `.format()`.
-
-## Docstrings
-
-- Every public function must have a docstring using the following format:
-
-  ```python
-  def my_function(arg: type) -> return_type:
-      """One-line summary.
-
-      Args:
-          arg: Description of the argument.
-
-      Returns:
-          Description of the return value.
-
-      Raises:
-          ValueError: If arg is invalid.
-      """
-  ```
-
-## Type Hints
-
-- Add type hints to all function signatures.
-
-## Testing (pytest)
-
-- Test files live in `examples/python/tests/` and must be named `test_*.py`.
-- Use `pytest` for all tests. Run with: `python -m pytest examples/python/tests/ -v`
-- Each function needs at minimum: one typical case, one edge case, and one error case.
-- Use `pytest.raises` for exception tests.
-
-## Imports
-
-- Use absolute imports from the `examples/python/` directory.
-- Configure paths via `conftest.py` or `pyproject.toml` rather than mutating `sys.path` in test files.
+- Support Python 3.11 and later. Use only the standard library in examples and exercises.
+- Add type hints to every function outside of tests.
+- `ruff` formats and lints the code. Do not disable a rule without a comment that says why.
+- Give public functions a docstring. In `examples/`, include `Args`, `Returns` and `Raises` where they apply.
+- Write tests with `pytest`. Use `pytest.mark.parametrize` for similar cases, and `pytest.raises` for errors.
+- Import modules by name, as in `from basics import factorial`. The search path is set in `pyproject.toml`, so never change `sys.path` in a test.

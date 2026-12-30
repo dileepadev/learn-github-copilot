@@ -6,13 +6,19 @@ requires-python = ">=3.11"
 dependencies = []
 
 [dependency-groups]
-dev = ["pytest>=9", "ruff>=0.14"]
+dev = ["pytest>=9", "pyyaml>=6", "ruff>=0.14"]
 
 [tool.uv]
 package = false
 
 [tool.pytest.ini_options]
-testpaths = ["examples/python/tests"]
+testpaths = ["examples/python/tests", "tests"]
+addopts = "--ignore=exercises/solutions"
+pythonpath = ["examples/python", "scripts", ".github/hooks"]
 
 [tool.ruff.lint]
 select = ["E", "F", "W", "I", "B", "UP", "SIM", "PTH"]
+
+[tool.ruff.lint.per-file-ignores]
+# The bugs in this file are the exercise.
+"exercises/03-find-the-bugs/orders.py" = ["B006"]
