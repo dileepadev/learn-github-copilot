@@ -2,13 +2,13 @@
 
 Five short exercises. Each one practices a different way to work with Copilot, and each has a check that you can run, so you know when you are done.
 
-| Exercise | You practice | Time |
-| --- | --- | --- |
-| [1. Inline suggestions](01-inline-suggestions/README.md) | Writing a comment that gets the right code | 15 min |
-| [2. Write tests](02-write-tests/README.md) | Getting tests that really find bugs | 20 min |
-| [3. Find the bugs](03-find-the-bugs/README.md) | Reviewing code with Copilot, and checking its answer | 20 min |
-| [4. Give an agent a task](04-agent-task/README.md) | Planning, delegating and reviewing a change | 30 min |
-| [5. Create a skill](05-create-a-skill/README.md) | Teaching Copilot a task you repeat | 20 min |
+| Exercise | You practice | Module | Time |
+| --- | --- | --- | --- |
+| [1. Inline suggestions](01-inline-suggestions/README.md) | Writing a comment that gets the right code | [2](../docs/02-inline-suggestions.md) | 15 min |
+| [2. Write tests](02-write-tests/README.md) | Getting tests that really find bugs | [3](../docs/03-chat-and-prompts.md) | 20 min |
+| [3. Find the bugs](03-find-the-bugs/README.md) | Reviewing code with Copilot, and checking its answer | [3](../docs/03-chat-and-prompts.md), [10](../docs/10-review-and-safety.md) | 20 min |
+| [4. Give an agent a task](04-agent-task/README.md) | Planning, delegating and reviewing a change | [4](../docs/04-plan-and-agent-mode.md) | 30 min |
+| [5. Create a skill](05-create-a-skill/README.md) | Teaching Copilot a task you repeat | [7](../docs/07-customize.md) | 20 min |
 
 ## Before you start
 
