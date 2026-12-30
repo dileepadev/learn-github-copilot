@@ -1,15 +1,14 @@
 # TODO
 
-This file tracks tasks, improvements, and features planned for upcoming updates or releases of this repository.  
+This file tracks tasks, improvements, and features planned for upcoming updates or releases of this repository.
 
->[!Note]
+> [!NOTE]
 > This list is **not exhaustive** and may change over time. Items are not necessarily in priority order.
 
 ## Upcoming Tasks
 
-Currently, there are no specific tasks available for the next release.
-
-<!-- Example Task List Format
-
-- [x] Task 1: Description of task 1.
-- [ ] Task 2: Description of task 2. -->
+- [ ] Try the exercises, the hook and the skills with a new Copilot Free account, and correct what differs.
+- [ ] Remove the notes about the Local harness of VS Code after it is gone (planned for February 2027).
+- [ ] Add a module about the GitHub Copilot app.
+- [ ] Add a module about the Copilot SDK.
+- [ ] Add exercises in JavaScript.
