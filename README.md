@@ -1,58 +1,61 @@
 # Learn GitHub Copilot
 
-This project is designed to explore and demonstrate the capabilities of GitHub Copilot. It includes examples, exercises, and demonstrations to help developers get the most out of AI-powered coding assistance.
+A free, practical course about [GitHub Copilot](https://github.com/features/copilot), for developers who are new to it or who only use it to complete code. It covers inline suggestions, chat, agents, the command line, code review and customization, and how to check what Copilot gives you.
 
-## What is GitHub Copilot?
+**[Start with module 1](docs/01-what-copilot-is.md)** · [Course overview](docs/README.md) · [Exercises](exercises/README.md) · [Glossary](docs/glossary.md)
 
-[GitHub Copilot](https://github.com/features/copilot) is an AI-powered coding assistant developed by GitHub and OpenAI. It helps developers write code faster by providing intelligent code completions, suggestions, and entire function implementations directly in the editor.
+## What is here
 
-## Key Capabilities
+| Part | Content |
+| --- | --- |
+| [Course](docs/README.md) | Ten short modules, from the first suggestion to working safely with agents |
+| [Exercises](exercises/README.md) | Five exercises, each with a check that tells you when you are done |
+| [Examples](examples/) | Python and JavaScript functions that Copilot helped to write, with notes about the bugs a review found |
+| [Copilot files](.github/) | Working instructions, skills, a custom agent, a hook and an MCP server to learn from |
 
-- **Code Completion** – Suggests single lines or entire functions as you type
-- **Code Generation** – Generates boilerplate, data structures, and algorithms from comments
-- **Documentation** – Writes docstrings and inline comments automatically
-- **Test Generation** – Creates unit tests for existing functions
-- **Language Support** – Works across dozens of languages including Python, JavaScript, TypeScript, Go, Java, C#, and more
+## The course
 
-## Getting Started
+1. [What GitHub Copilot is](docs/01-what-copilot-is.md)
+2. [Set up and inline suggestions](docs/02-inline-suggestions.md)
+3. [Chat, and prompts that work](docs/03-chat-and-prompts.md)
+4. [Plan mode and agent mode](docs/04-plan-and-agent-mode.md)
+5. [Copilot CLI](docs/05-copilot-cli.md)
+6. [Cloud agent and code review on GitHub](docs/06-cloud-agent-and-code-review.md)
+7. [Customize Copilot](docs/07-customize.md)
+8. [MCP servers and hooks](docs/08-mcp-and-hooks.md)
+9. [Models, cost, and Microsoft Foundry](docs/09-models-cost-and-foundry.md)
+10. [Review AI-written code and work safely](docs/10-review-and-safety.md)
 
-1. **Install GitHub Copilot** – Available as an extension for [VS Code](https://marketplace.visualstudio.com/items?itemName=GitHub.copilot), JetBrains IDEs, Neovim, and more.
-2. **Authenticate** – Sign in with your GitHub account that has an active Copilot subscription.
-3. **Start coding** – Open any file and start typing; Copilot will suggest completions automatically.
-4. **Accept suggestions** – Press `Tab` to accept a suggestion, or `Esc` to dismiss it.
+## Quick start
 
-## Examples
+To read the course, you need nothing but a browser. For the exercises you need a GitHub account with Copilot, an editor, Git, and [uv](https://docs.astral.sh/uv/getting-started/installation/).
 
-The `examples/` directory contains hands-on demonstrations of GitHub Copilot capabilities:
+1. [Fork this repository](https://github.com/dileepadev/learn-github-copilot/fork) and clone your fork.
+2. Install the tools and run the tests:
 
-| Example | Description |
-| --------- | ------------- |
-| [`examples/python/basics.py`](examples/python/basics.py) | Python functions generated with Copilot assistance |
-| [`examples/python/tests/test_basics.py`](examples/python/tests/test_basics.py) | pytest tests for the Python examples |
-| [`examples/javascript/basics.js`](examples/javascript/basics.js) | JavaScript utilities generated with Copilot assistance |
-| [`examples/javascript/tests/basics.test.js`](examples/javascript/tests/basics.test.js) | Node.js tests for the JavaScript examples |
+   ```bash
+   uv sync
+   uv run pytest
+   ```
 
-The `exercises/` directory has [five exercises](exercises/README.md), each with a check that you can run.
+3. Open the folder in your editor and start with [Exercise 1](exercises/01-inline-suggestions/README.md).
 
-## GitHub Copilot Configuration Files
+This repository contains [a hook](.github/hooks/guard.py) that runs on your computer when you use Copilot here. It blocks a few git commands that lose work. [Module 8](docs/08-mcp-and-hooks.md#hooks) explains it. Read it before you trust the folder.
 
-This repository includes dedicated GitHub Copilot configuration files to enhance Copilot's suggestions and enable reusable workflows:
+## What it costs
 
-| File | Purpose |
-| ------ | --------- |
-| [`.github/copilot-instructions.md`](.github/copilot-instructions.md) | Repository-wide custom instructions applied to every Copilot interaction |
-| [`.github/instructions/python.instructions.md`](.github/instructions/python.instructions.md) | Path-specific instructions applied when working on Python files |
-| [`.github/instructions/javascript.instructions.md`](.github/instructions/javascript.instructions.md) | Path-specific instructions applied when working on JavaScript files |
-| [`.github/skills/`](.github/skills/) | Skills for adding an example and for writing tests |
-| [`.github/agents/course-reviewer.agent.md`](.github/agents/course-reviewer.agent.md) | Custom agent that reviews course pages |
-| [`.github/hooks/guard.json`](.github/hooks/guard.json) | Hook that stops a few git commands that lose work |
-| [`.mcp.json`](.mcp.json) | Connects Copilot to the Microsoft Learn documentation |
-| [`AGENTS.md`](AGENTS.md) | Instructions for AI coding agents (Copilot agent mode, etc.) |
+The course is free. [Copilot Free](https://docs.github.com/en/copilot/get-started/plans) is enough to start. Code review on GitHub, choosing a model, and a larger monthly allowance need a paid plan. The checks in this repository never call Copilot.
+
+## How current is it?
+
+Copilot changes every month. Each page shows when it was last checked against the official documentation, and links to its sources. If something is wrong, please [open an issue](https://github.com/dileepadev/learn-github-copilot/issues/new/choose).
+
+This is a community project. It is not an official GitHub or Microsoft course.
 
 ## Contributing
 
-Contributions and improvements are encouraged to enhance the quality and usefulness of this repository. Please read [CONTRIBUTING.md](CONTRIBUTING.md) for details on how to get involved.
+Corrections are very welcome, also small ones. See [CONTRIBUTING.md](CONTRIBUTING.md) and the [code of conduct](CODE_OF_CONDUCT.md).
 
 ## License
 
-This repository does not currently include an explicit open-source license. All rights are reserved. You may browse and learn from the code in this repository, but you may not copy, distribute, or reuse it in your own projects without explicit permission from the project owner or until a LICENSE file is added.
+[MIT](LICENSE)
