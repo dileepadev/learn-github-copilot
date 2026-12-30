@@ -40,6 +40,8 @@ You will create a skill that adds an entry to the changelog of this repository.
 
 7. Improve the steps until you like the result. Then undo the test entry.
 
+If your editor does not find the skill, try Copilot CLI, which all plans include. The [plans page](https://docs.github.com/en/copilot/get-started/plans) lists some chat skills in editors as not included in the Free plan.
+
 In Copilot CLI, run `/skills reload` after you change a skill, or start a new session.
 
 ## Think about it

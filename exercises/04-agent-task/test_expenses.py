@@ -70,7 +70,7 @@ def test_by_month_sorts_the_months(csv_file, capsys):
     ]
 
 
-def test_category_and_by_month_together(capsys):
+def test_by_month_for_travel_only(capsys):
     assert main([SAMPLE, "--category", "travel", "--by-month"]) == 0
     assert capsys.readouterr().out.splitlines() == [
         "2026-10: 48.00",

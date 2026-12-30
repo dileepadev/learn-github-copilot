@@ -26,7 +26,7 @@ Five short exercises. Each one practices a different way to work with Copilot, a
    git switch -c my-exercises
    ```
 
-You need Copilot for the exercises, and the Free plan is enough. The checks themselves never call Copilot.
+You need Copilot for the exercises. The Free plan is enough to start, but its monthly allowance is small, so use a new chat for each exercise. The checks themselves never call Copilot.
 
 ## Solutions
 
