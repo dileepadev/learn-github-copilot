@@ -9,6 +9,7 @@ A course about GitHub Copilot. The readers are developers who are new to it.
 | Path | Content |
 | --- | --- |
 | `examples/` | Small functions in Python and JavaScript that Copilot helped to write, with tests |
+| `docs/` | The course: ten modules, a glossary, and a page about what changed |
 | `exercises/` | Five exercises, each with a check |
 | `exercises/solutions/` | One solution for each exercise |
 | `scripts/` | The checks for links, exercises and Copilot customization files |
